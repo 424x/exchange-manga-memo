@@ -1,0 +1,45 @@
+Required Notice: Copyright (c) 2026 424x (https://github.com/424x)
+
+漫画批注本（网页版）
+本项目自己的代码（index.html、js/、icon.png）按 PolyForm Noncommercial License 1.0.0 授权，禁止商用。
+全文见 LICENSE.txt，或 https://polyformproject.org/licenses/noncommercial/1.0.0
+
+额外许可（在上述许可证之外另行授予）：
+你可以用本工具看漫画、记批注和心得，并把自己写的内容用在任何地方，包括收费的文章、课程和其他商业作品。
+你写的批注和心得归你，可以商用。
+这项许可只针对用工具记下的你自己的内容。工具本身（包括修改版）不能出售，也不能放进收费的产品或服务里。
+漫画的版权归原作者和出版方，本许可不包含任何漫画内容，也不包含截图里的漫画画面。
+
+免责声明：
+本工具不提供任何漫画，使用者打开的 PDF 由使用者自行负责；本工具及作者不对任何侵权漫画 PDF 承担责任。
+
+Additional permission, granted in addition to the license above:
+You may use this tool to read comics and write your own annotations and notes, and
+you may use what you write for any purpose, including commercial works. The licensor
+claims no rights in your notes. This permission does not allow selling the tool
+itself, modified or not, or including it in a paid product or service. It grants no
+rights in any comic you open with the tool, including the page images in screenshots
+and backup files.
+
+Disclaimer:
+This tool does not provide any comics. Users are solely responsible for the PDF files
+they open. The tool and its author accept no liability for any infringing comic PDF.
+
+下面的第三方组件不受上述许可证约束，各自按原来的许可证授权。
+
+----------------------------------------------------------------
+1. PDF.js 4.10.38（legacy 版）
+   Copyright 2024 Mozilla Foundation
+   许可证：Apache License 2.0，全文见 licenses/PDFjs-Apache-2.0.txt
+   来源：https://www.npmjs.com/package/pdfjs-dist/v/4.10.38
+   文件：vendor/pdfjs/ 下的 2 个文件，未修改。
+
+PDF.js 的这两个文件里还带有：
+
+2. core-js 3.39.0
+   Copyright (c) 2014-2024 Denis Pushkarev
+   许可证：MIT，全文见 licenses/core-js-MIT.txt
+
+3. OpenJPEG（用来打开 JPEG 2000 图片）
+   许可证：BSD 2-Clause，版权人和全文见 licenses/OpenJPEG-BSD-2-Clause.txt
+   Mozilla 的封装部分见 licenses/PDFjs-OpenJPEG-BSD-2-Clause.txt
